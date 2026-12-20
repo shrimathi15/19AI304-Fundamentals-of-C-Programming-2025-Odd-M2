@@ -56,7 +56,38 @@
 ### Step 11:
   Stop
 # Program:
+#include <stdio.h>
+
+int main() {
+    float math, science, english, average;
+
+    printf("Enter Math mark: ");
+    scanf("%f", &math);
+
+    printf("Enter Science mark: ");
+    scanf("%f", &science);
+
+    printf("Enter English mark: ");
+    scanf("%f", &english);
+
+    average = (math + science + english) / 3.0;
+    printf("Average = %.2f\n", average);
+
+    if (average >= 90) {
+        printf("Grade A\n");
+    } else if (average >= 75) {
+        printf("Grade B\n");
+    } else if (average >= 50) {
+        printf("Grade C\n");
+    } else {
+        printf("Grade F\n");
+    }
+
+    return 0;
+}
 # Output:
+<img width="652" height="225" alt="image" src="https://github.com/user-attachments/assets/d0714ac0-518f-46b9-8521-792c3d54b63b" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -88,7 +119,23 @@ Thus, the program was implemented and executed successfully, and the required ou
   Stop
 
 # Program:
+#include <stdio.h>
+
+int main() {
+    int number, i;
+
+    printf("Enter a number: ");
+    scanf("%d", &number);
+
+    for (i = 1; i <= 10; i++) {
+        printf("%d x %d = %d\n", number, i, number * i);
+    }
+
+    return 0;
+}
 # Output:
+<img width="482" height="241" alt="image" src="https://github.com/user-attachments/assets/437fcc8f-7930-4d15-b47c-a4e155c3722b" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -131,7 +178,37 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 7:   
   Stop
 # Program:
+#include <stdio.h>
+
+int main() {
+    int n, i = 2, f = 0;
+
+    printf("Enter a number: ");
+    scanf("%d", &n);
+
+    if (n <= 1) {
+        f = 1;
+    } else {
+        while (i <= n - 1) {
+            if (n % i == 0) {
+                f = 1;
+                break;
+            }
+            i++;
+        }
+    }
+
+    if (f == 0) {
+        printf("%d is a prime number.\n", n);
+    } else {
+        printf("%d is not a prime number.\n", n);
+    }
+
+    return 0;
+}
 # Output:
+<img width="332" height="207" alt="image" src="https://github.com/user-attachments/assets/71e6dcb2-89ce-4069-803d-0470962411d9" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -179,7 +256,36 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+#include <stdio.h>
+
+int main() {
+    int i, j, n;
+
+    printf("Enter n: ");
+    scanf("%d", &n);
+
+    for (i = 1; i <= n; i++) {
+        for (j = 1; j <= n; j++) {
+            if (i == 1) {
+                printf("%d", j);
+            } else if (i == n) {
+                printf("%d", n - j + 1);
+            } else if (j == 1) {
+                printf("%d", i);
+            } else if (j == n) {
+                printf("%d", n - i + 1);
+            } else {
+                printf(" ");
+            }
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
 # Output:
+<img width="397" height="250" alt="image" src="https://github.com/user-attachments/assets/10ae5c9d-8965-4422-bbde-63de80421125" />
+
 # Result: 
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -232,6 +338,37 @@ Thus, the program was implemented and executed successfully, and the required ou
   Decrease i by 1 and go back to Step 6.
 ### Step 8:
   Stop
+# Program:
+#include <stdio.h>
+
+int main() {
+    int n, i, j;
+
+    printf("Enter n: ");
+    scanf("%d", &n);
+
+    printf("0\n");
+
+    for (i = n; i >= 1; i--) {
+        for (j = i; j <= n; j++) {
+            printf("%d ", j);
+        }
+
+        printf("0 ");
+
+        for (j = n; j >= i; j--) {
+            printf("%d ", j);
+        }
+
+        printf("\n");
+    }
+
+    return 0;
+}
+# Output:
+<img width="312" height="242" alt="image" src="https://github.com/user-attachments/assets/69079b3e-d98e-4d91-b086-0f7beb2af897" />
+
+
 # Result:
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
